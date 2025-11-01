@@ -1,0 +1,28 @@
+/* Estilos personalizados */
+body {
+  padding-top: 70px;
+  background-color: #f8f9fa;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-card .card-body {
+  flex: 1 1 auto;
+}
+
+#invoiceBox {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 575px) {
+  body {
+    padding-top: 60px;
+  }
+}
